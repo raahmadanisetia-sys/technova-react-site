@@ -1,0 +1,16 @@
+// Membuat komponen navigasi halaman.
+export default function Navbar() {
+  return (
+    // Membuat bilah navigasi dengan gaya inline.
+    <nav style={{ display: 'flex', justifyContent: 'space-between', padding: '1rem', background: '#1e293b', color: '#fff' }}>
+      {/* Menampilkan nama brand aplikasi. */}
+      <h2>TechNova</h2>
+      {/* Menampilkan daftar menu navigasi. */}
+      <ul style={{ display: 'flex', listStyle: 'none', gap: '1rem' }}>
+        <li>Beranda</li>
+        <li>Layanan</li>
+        <li>Kontak</li>
+      </ul>
+    </nav>
+  );
+}

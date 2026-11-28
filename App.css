@@ -1,0 +1,334 @@
+/* Mengatur tinggi minimum pembungkus aplikasi. */
+.app-wrapper {
+  min-height: 100vh;
+}
+
+/* Mengatur gaya bilah navigasi. */
+.navbar {
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* Mengatur teks brand pada navigasi. */
+.navbar h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* Mengatur tata letak daftar navigasi. */
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Mengatur gaya tautan navigasi. */
+.nav-link {
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+/* Mengubah warna tautan saat kursor diarahkan. */
+.nav-link:hover {
+  color: #93c5fd;
+}
+
+/* Mengatur area hero utama. */
+.hero-section {
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(135deg, #2563eb 0%, #6366f1 100%);
+  color: #ffffff;
+}
+
+/* Mengatur judul pada bagian hero. */
+.hero-section h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.05;
+}
+
+/* Mengatur teks pendukung pada bagian hero. */
+.hero-section p {
+  max-width: 720px;
+  margin: 1.5rem auto 2rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.05rem;
+}
+
+/* Mengatur gaya tombol pada bagian hero. */
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.95rem 1.75rem;
+  background: #ffffff;
+  color: #1d4ed8;
+  border-radius: 9999px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Mengubah tampilan tombol saat disentuh kursor. */
+.hero-button:hover {
+  background: #e0f2fe;
+  transform: translateY(-1px);
+}
+
+/* Mengatur jarak dalam setiap bagian konten. */
+.section {
+  padding: 5rem 1.5rem;
+}
+
+/* Memberi warna latar terang pada bagian tertentu. */
+.section-light {
+  background: #f8fafc;
+}
+
+/* Mengatur gaya judul setiap bagian. */
+.section-heading {
+  font-size: clamp(2rem, 2.5vw, 2.75rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+/* Mengatur teks deskripsi pada bagian konten. */
+.section-text {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #475569;
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* Membuat tata letak tiga kolom. */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Mengatur wadah kartu konten. */
+.section-card {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  padding: 2rem;
+}
+
+/* Mengatur judul kartu konten. */
+.section-card h4 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+/* Mengatur paragraf kartu konten. */
+.section-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.75;
+}
+
+/* Mengatur tata letak bagian kontak. */
+.contact-wrapper {
+  max-width: 1000px;
+  margin: 3rem auto 0;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Mengatur kartu formulir kontak. */
+.contact-card {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Mengatur wadah ilustrasi kontak. */
+.contact-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Mengatur ukuran gambar ilustrasi. */
+.illustration-svg {
+  width: 100%;
+  height: auto;
+  max-width: 460px;
+}
+
+/* Menyesuaikan tata letak untuk layar berukuran sedang. */
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+  .contact-illustration {
+    order: -1;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Mengatur susunan kolom formulir. */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Mengatur label setiap kolom formulir. */
+.contact-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Mengatur tampilan input dan area pesan. */
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.9rem;
+  padding: 0.95rem 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #f8fafc;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Menampilkan efek saat input difokuskan. */
+.contact-input:focus,
+.contact-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+/* Mengatur tinggi minimal area pesan. */
+.contact-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Mengatur tombol pengiriman formulir. */
+.contact-button {
+  align-self: flex-start;
+  padding: 0.9rem 1.4rem;
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #2563eb 0%, #6366f1 100%);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Menambahkan efek saat tombol kontak disentuh kursor. */
+.contact-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.22);
+}
+
+/* Mengatur tampilan pesan setelah pengiriman berhasil. */
+.contact-success {
+  background: #ecfdf3;
+  border: 1px solid #86efac;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  color: #166534;
+}
+
+/* Mengatur judul pesan berhasil. */
+.contact-success h4 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+/* Mengatur teks pesan berhasil. */
+.contact-success p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+/* Mengatur ukuran dan bentuk foto anggota tim. */
+.team-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 9999px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 1.25rem;
+}
+
+/* Menengahkan isi kartu anggota tim. */
+.team-card {
+  text-align: center;
+}
+
+/* Mengatur nama anggota tim. */
+.team-card h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+/* Mengatur jabatan anggota tim. */
+.team-card p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Mengatur tampilan bagian footer. */
+.footer {
+  background: #1d4ed8;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+/* Menghapus margin bawaan paragraf footer. */
+.footer p {
+  margin: 0;
+}
+
+/* Menyusun kartu tim menjadi satu kolom pada layar kecil. */
+@media (max-width: 700px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
